@@ -1711,3 +1711,17 @@
 2026-12-17 16:39:11,425 [INFO] Saved JSON -> data/data.json
 2026-12-17 16:39:11,427 [INFO] Saved CSV  -> data/data.csv
 2026-12-17 16:39:11,427 [INFO] Done ✓
+2026-12-18 16:18:01,534 [INFO] ==================================================
+2026-12-18 16:18:01,534 [INFO] NEPSE Tracker – Scrape Run
+2026-12-18 16:18:01,534 [INFO] ==================================================
+2026-12-18 16:18:01,534 [INFO] Scraping NepseAlpha …
+2026-12-18 16:18:02,982 [INFO]   -> 0 records from NepseAlpha
+2026-12-18 16:18:04,983 [INFO] Scraping ShareSansar …
+2026-12-18 16:18:05,627 [INFO]   -> 360 records from ShareSansar
+2026-12-18 16:18:07,628 [INFO] Scraping Merolagani …
+2026-12-18 16:18:22,716 [WARNING] Merolagani scrape failed: HTTPSConnectionPool(host='merolagani.com', port=443): Max retries exceeded with url: /StockQuote.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='merolagani.com', port=443) at 0x7f23330957d0>, 'Connection to merolagani.com timed out. (connect timeout=15)'))
+2026-12-18 16:18:22,717 [INFO]   -> 0 records from Merolagani
+2026-12-18 16:18:22,718 [INFO] Merged -> 360 unique stocks
+2026-12-18 16:18:22,722 [INFO] Saved JSON -> data/data.json
+2026-12-18 16:18:22,724 [INFO] Saved CSV  -> data/data.csv
+2026-12-18 16:18:22,724 [INFO] Done ✓
