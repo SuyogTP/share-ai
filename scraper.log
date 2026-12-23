@@ -1751,3 +1751,16 @@
 2026-12-22 17:34:42,653 [INFO] Saved JSON -> data/data.json
 2026-12-22 17:34:42,655 [INFO] Saved CSV  -> data/data.csv
 2026-12-22 17:34:42,655 [INFO] Done ✓
+2026-12-23 17:23:45,219 [INFO] ==================================================
+2026-12-23 17:23:45,219 [INFO] NEPSE Tracker – Scrape Run
+2026-12-23 17:23:45,219 [INFO] ==================================================
+2026-12-23 17:23:45,219 [INFO] Scraping NepseAlpha …
+2026-12-23 17:23:46,487 [INFO]   -> 0 records from NepseAlpha
+2026-12-23 17:23:48,488 [INFO] Scraping ShareSansar …
+2026-12-23 17:23:48,896 [INFO]   -> 358 records from ShareSansar
+2026-12-23 17:23:50,897 [INFO] Scraping Merolagani …
+2026-12-23 17:23:53,759 [INFO]   -> 100 records from Merolagani
+2026-12-23 17:23:53,761 [INFO] Merged -> 458 unique stocks
+2026-12-23 17:23:53,796 [INFO] Saved JSON -> data/data.json
+2026-12-23 17:23:53,800 [INFO] Saved CSV  -> data/data.csv
+2026-12-23 17:23:53,800 [INFO] Done ✓
