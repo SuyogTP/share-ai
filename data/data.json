@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T18:05:37.967067Z",
-  "generated_date": "2026-12-29",
+  "generated_at": "2026-12-30T21:26:42.962539Z",
+  "generated_date": "2026-12-30",
   "total_stocks": 459,
   "stocks": [
     {
@@ -20,7 +20,7 @@
       "roe_score": 20,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966926Z"
+      "last_updated": "2026-12-30T21:26:42.962450Z"
     },
     {
       "symbol": "82",
@@ -39,7 +39,7 @@
       "roe_score": 20,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966889Z"
+      "last_updated": "2026-12-30T21:26:42.962422Z"
     },
     {
       "symbol": "66",
@@ -58,7 +58,7 @@
       "roe_score": 5,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966853Z"
+      "last_updated": "2026-12-30T21:26:42.962387Z"
     },
     {
       "symbol": "30",
@@ -77,7 +77,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966766Z"
+      "last_updated": "2026-12-30T21:26:42.962312Z"
     },
     {
       "symbol": "79",
@@ -96,7 +96,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966880Z"
+      "last_updated": "2026-12-30T21:26:42.962414Z"
     },
     {
       "symbol": "43",
@@ -115,7 +115,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966795Z"
+      "last_updated": "2026-12-30T21:26:42.962341Z"
     },
     {
       "symbol": "71",
@@ -134,7 +134,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966863Z"
+      "last_updated": "2026-12-30T21:26:42.962396Z"
     },
     {
       "symbol": "6",
@@ -153,7 +153,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966717Z"
+      "last_updated": "2026-12-30T21:26:42.962260Z"
     },
     {
       "symbol": "7",
@@ -172,7 +172,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966720Z"
+      "last_updated": "2026-12-30T21:26:42.962262Z"
     },
     {
       "symbol": "10",
@@ -191,7 +191,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966726Z"
+      "last_updated": "2026-12-30T21:26:42.962268Z"
     },
     {
       "symbol": "15",
@@ -210,7 +210,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966736Z"
+      "last_updated": "2026-12-30T21:26:42.962279Z"
     },
     {
       "symbol": "19",
@@ -229,7 +229,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966744Z"
+      "last_updated": "2026-12-30T21:26:42.962287Z"
     },
     {
       "symbol": "20",
@@ -248,7 +248,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966746Z"
+      "last_updated": "2026-12-30T21:26:42.962290Z"
     },
     {
       "symbol": "21",
@@ -267,7 +267,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966748Z"
+      "last_updated": "2026-12-30T21:26:42.962292Z"
     },
     {
       "symbol": "22",
@@ -286,7 +286,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966750Z"
+      "last_updated": "2026-12-30T21:26:42.962296Z"
     },
     {
       "symbol": "23",
@@ -305,7 +305,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966752Z"
+      "last_updated": "2026-12-30T21:26:42.962298Z"
     },
     {
       "symbol": "24",
@@ -324,7 +324,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966754Z"
+      "last_updated": "2026-12-30T21:26:42.962300Z"
     },
     {
       "symbol": "25",
@@ -343,7 +343,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966757Z"
+      "last_updated": "2026-12-30T21:26:42.962302Z"
     },
     {
       "symbol": "28",
@@ -362,7 +362,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966762Z"
+      "last_updated": "2026-12-30T21:26:42.962308Z"
     },
     {
       "symbol": "34",
@@ -381,7 +381,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966776Z"
+      "last_updated": "2026-12-30T21:26:42.962321Z"
     },
     {
       "symbol": "35",
@@ -400,7 +400,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966778Z"
+      "last_updated": "2026-12-30T21:26:42.962323Z"
     },
     {
       "symbol": "39",
@@ -419,7 +419,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966785Z"
+      "last_updated": "2026-12-30T21:26:42.962331Z"
     },
     {
       "symbol": "40",
@@ -438,7 +438,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966787Z"
+      "last_updated": "2026-12-30T21:26:42.962333Z"
     },
     {
       "symbol": "41",
@@ -457,7 +457,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966789Z"
+      "last_updated": "2026-12-30T21:26:42.962335Z"
     },
     {
       "symbol": "50",
@@ -476,7 +476,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966818Z"
+      "last_updated": "2026-12-30T21:26:42.962353Z"
     },
     {
       "symbol": "54",
@@ -495,7 +495,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966829Z"
+      "last_updated": "2026-12-30T21:26:42.962363Z"
     },
     {
       "symbol": "55",
@@ -514,7 +514,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966831Z"
+      "last_updated": "2026-12-30T21:26:42.962365Z"
     },
     {
       "symbol": "64",
@@ -533,7 +533,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966849Z"
+      "last_updated": "2026-12-30T21:26:42.962383Z"
     },
     {
       "symbol": "70",
@@ -552,7 +552,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966861Z"
+      "last_updated": "2026-12-30T21:26:42.962394Z"
     },
     {
       "symbol": "73",
@@ -571,7 +571,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966869Z"
+      "last_updated": "2026-12-30T21:26:42.962403Z"
     },
     {
       "symbol": "80",
@@ -590,7 +590,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966883Z"
+      "last_updated": "2026-12-30T21:26:42.962416Z"
     },
     {
       "symbol": "85",
@@ -609,7 +609,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966895Z"
+      "last_updated": "2026-12-30T21:26:42.962428Z"
     },
     {
       "symbol": "87",
@@ -628,7 +628,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966899Z"
+      "last_updated": "2026-12-30T21:26:42.962432Z"
     },
     {
       "symbol": "95",
@@ -647,7 +647,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966923Z"
+      "last_updated": "2026-12-30T21:26:42.962448Z"
     },
     {
       "symbol": "97",
@@ -666,7 +666,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966929Z"
+      "last_updated": "2026-12-30T21:26:42.962453Z"
     },
     {
       "symbol": "99",
@@ -685,7 +685,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966933Z"
+      "last_updated": "2026-12-30T21:26:42.962457Z"
     },
     {
       "symbol": "100",
@@ -704,7 +704,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966935Z"
+      "last_updated": "2026-12-30T21:26:42.962459Z"
     },
     {
       "symbol": "ACLBSL",
@@ -725,7 +725,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966012Z"
+      "last_updated": "2026-12-30T21:26:42.961670Z"
     },
     {
       "symbol": "ADBL",
@@ -746,7 +746,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966026Z"
+      "last_updated": "2026-12-30T21:26:42.961684Z"
     },
     {
       "symbol": "ADBLD83",
@@ -767,7 +767,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966029Z"
+      "last_updated": "2026-12-30T21:26:42.961687Z"
     },
     {
       "symbol": "AHL",
@@ -788,7 +788,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966031Z"
+      "last_updated": "2026-12-30T21:26:42.961689Z"
     },
     {
       "symbol": "AHPC",
@@ -809,7 +809,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966033Z"
+      "last_updated": "2026-12-30T21:26:42.961691Z"
     },
     {
       "symbol": "AKJCL",
@@ -830,7 +830,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966036Z"
+      "last_updated": "2026-12-30T21:26:42.961693Z"
     },
     {
       "symbol": "AKPL",
@@ -851,7 +851,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966037Z"
+      "last_updated": "2026-12-30T21:26:42.961695Z"
     },
     {
       "symbol": "ALICL",
@@ -872,7 +872,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966047Z"
+      "last_updated": "2026-12-30T21:26:42.961704Z"
     },
     {
       "symbol": "ANLB",
@@ -893,7 +893,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966049Z"
+      "last_updated": "2026-12-30T21:26:42.961706Z"
     },
     {
       "symbol": "APHL",
@@ -914,7 +914,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966052Z"
+      "last_updated": "2026-12-30T21:26:42.961710Z"
     },
     {
       "symbol": "API",
@@ -935,7 +935,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966054Z"
+      "last_updated": "2026-12-30T21:26:42.961712Z"
     },
     {
       "symbol": "AVYAN",
@@ -956,7 +956,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966056Z"
+      "last_updated": "2026-12-30T21:26:42.961713Z"
     },
     {
       "symbol": "BANDIPUR",
@@ -977,7 +977,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966057Z"
+      "last_updated": "2026-12-30T21:26:42.961715Z"
     },
     {
       "symbol": "BARUN",
@@ -998,7 +998,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966059Z"
+      "last_updated": "2026-12-30T21:26:42.961716Z"
     },
     {
       "symbol": "BBC",
@@ -1019,7 +1019,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966060Z"
+      "last_updated": "2026-12-30T21:26:42.961718Z"
     },
     {
       "symbol": "BEDC",
@@ -1040,7 +1040,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966062Z"
+      "last_updated": "2026-12-30T21:26:42.961719Z"
     },
     {
       "symbol": "BENH",
@@ -1061,7 +1061,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966063Z"
+      "last_updated": "2026-12-30T21:26:42.961721Z"
     },
     {
       "symbol": "BFC",
@@ -1082,7 +1082,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966065Z"
+      "last_updated": "2026-12-30T21:26:42.961722Z"
     },
     {
       "symbol": "BGWT",
@@ -1103,7 +1103,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966066Z"
+      "last_updated": "2026-12-30T21:26:42.961723Z"
     },
     {
       "symbol": "BHCL",
@@ -1124,7 +1124,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966069Z"
+      "last_updated": "2026-12-30T21:26:42.961726Z"
     },
     {
       "symbol": "BHDC",
@@ -1145,7 +1145,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966070Z"
+      "last_updated": "2026-12-30T21:26:42.961728Z"
     },
     {
       "symbol": "BHL",
@@ -1166,7 +1166,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966072Z"
+      "last_updated": "2026-12-30T21:26:42.961729Z"
     },
     {
       "symbol": "BHPL",
@@ -1187,7 +1187,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966073Z"
+      "last_updated": "2026-12-30T21:26:42.961731Z"
     },
     {
       "symbol": "BJHL",
@@ -1208,7 +1208,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966075Z"
+      "last_updated": "2026-12-30T21:26:42.961732Z"
     },
     {
       "symbol": "BNHC",
@@ -1229,7 +1229,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966076Z"
+      "last_updated": "2026-12-30T21:26:42.961733Z"
     },
     {
       "symbol": "BNT",
@@ -1250,7 +1250,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966078Z"
+      "last_updated": "2026-12-30T21:26:42.961735Z"
     },
     {
       "symbol": "BPCL",
@@ -1271,7 +1271,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966079Z"
+      "last_updated": "2026-12-30T21:26:42.961736Z"
     },
     {
       "symbol": "BUNGAL",
@@ -1292,7 +1292,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966080Z"
+      "last_updated": "2026-12-30T21:26:42.961737Z"
     },
     {
       "symbol": "C30MF",
@@ -1313,7 +1313,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966082Z"
+      "last_updated": "2026-12-30T21:26:42.961739Z"
     },
     {
       "symbol": "CBBL",
@@ -1334,7 +1334,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966084Z"
+      "last_updated": "2026-12-30T21:26:42.961742Z"
     },
     {
       "symbol": "CFCL",
@@ -1355,7 +1355,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966086Z"
+      "last_updated": "2026-12-30T21:26:42.961743Z"
     },
     {
       "symbol": "CGH",
@@ -1376,7 +1376,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966087Z"
+      "last_updated": "2026-12-30T21:26:42.961744Z"
     },
     {
       "symbol": "CHCL",
@@ -1397,7 +1397,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966089Z"
+      "last_updated": "2026-12-30T21:26:42.961746Z"
     },
     {
       "symbol": "CHDC",
@@ -1418,7 +1418,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966090Z"
+      "last_updated": "2026-12-30T21:26:42.961747Z"
     },
     {
       "symbol": "CHL",
@@ -1439,7 +1439,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966091Z"
+      "last_updated": "2026-12-30T21:26:42.961749Z"
     },
     {
       "symbol": "CIT",
@@ -1460,7 +1460,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966093Z"
+      "last_updated": "2026-12-30T21:26:42.961750Z"
     },
     {
       "symbol": "CITY",
@@ -1481,7 +1481,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966094Z"
+      "last_updated": "2026-12-30T21:26:42.961751Z"
     },
     {
       "symbol": "CKHL",
@@ -1502,7 +1502,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966095Z"
+      "last_updated": "2026-12-30T21:26:42.961752Z"
     },
     {
       "symbol": "CLI",
@@ -1523,7 +1523,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966097Z"
+      "last_updated": "2026-12-30T21:26:42.961754Z"
     },
     {
       "symbol": "CORBL",
@@ -1544,7 +1544,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966100Z"
+      "last_updated": "2026-12-30T21:26:42.961757Z"
     },
     {
       "symbol": "CSY",
@@ -1565,7 +1565,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966105Z"
+      "last_updated": "2026-12-30T21:26:42.961760Z"
     },
     {
       "symbol": "CZBIL",
@@ -1586,7 +1586,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966110Z"
+      "last_updated": "2026-12-30T21:26:42.961763Z"
     },
     {
       "symbol": "DDBL",
@@ -1607,7 +1607,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966114Z"
+      "last_updated": "2026-12-30T21:26:42.961764Z"
     },
     {
       "symbol": "DHEL",
@@ -1628,7 +1628,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966116Z"
+      "last_updated": "2026-12-30T21:26:42.961765Z"
     },
     {
       "symbol": "DHPL",
@@ -1649,7 +1649,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966118Z"
+      "last_updated": "2026-12-30T21:26:42.961767Z"
     },
     {
       "symbol": "DLBS",
@@ -1670,7 +1670,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966120Z"
+      "last_updated": "2026-12-30T21:26:42.961768Z"
     },
     {
       "symbol": "DOLTI",
@@ -1691,7 +1691,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966122Z"
+      "last_updated": "2026-12-30T21:26:42.961769Z"
     },
     {
       "symbol": "DORDI",
@@ -1712,7 +1712,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966126Z"
+      "last_updated": "2026-12-30T21:26:42.961772Z"
     },
     {
       "symbol": "EBL",
@@ -1733,7 +1733,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966128Z"
+      "last_updated": "2026-12-30T21:26:42.961773Z"
     },
     {
       "symbol": "EBLD86",
@@ -1754,7 +1754,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966130Z"
+      "last_updated": "2026-12-30T21:26:42.961775Z"
     },
     {
       "symbol": "EBLD91",
@@ -1775,7 +1775,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966132Z"
+      "last_updated": "2026-12-30T21:26:42.961776Z"
     },
     {
       "symbol": "EBLEB89",
@@ -1796,7 +1796,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966134Z"
+      "last_updated": "2026-12-30T21:26:42.961777Z"
     },
     {
       "symbol": "ECL",
@@ -1817,7 +1817,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966136Z"
+      "last_updated": "2026-12-30T21:26:42.961779Z"
     },
     {
       "symbol": "EDBL",
@@ -1838,7 +1838,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966139Z"
+      "last_updated": "2026-12-30T21:26:42.961780Z"
     },
     {
       "symbol": "EHPL",
@@ -1859,7 +1859,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966141Z"
+      "last_updated": "2026-12-30T21:26:42.961781Z"
     },
     {
       "symbol": "ENL",
@@ -1880,7 +1880,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966143Z"
+      "last_updated": "2026-12-30T21:26:42.961784Z"
     },
     {
       "symbol": "FMDBL",
@@ -1901,7 +1901,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966145Z"
+      "last_updated": "2026-12-30T21:26:42.961786Z"
     },
     {
       "symbol": "FOWAD",
@@ -1922,7 +1922,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966149Z"
+      "last_updated": "2026-12-30T21:26:42.961789Z"
     },
     {
       "symbol": "GBBD85",
@@ -1943,7 +1943,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966151Z"
+      "last_updated": "2026-12-30T21:26:42.961790Z"
     },
     {
       "symbol": "GBBL",
@@ -1964,7 +1964,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966153Z"
+      "last_updated": "2026-12-30T21:26:42.961791Z"
     },
     {
       "symbol": "GBILD84/85",
@@ -1985,7 +1985,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966155Z"
+      "last_updated": "2026-12-30T21:26:42.961793Z"
     },
     {
       "symbol": "GBIME",
@@ -2006,7 +2006,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966157Z"
+      "last_updated": "2026-12-30T21:26:42.961794Z"
     },
     {
       "symbol": "GBIMESY2",
@@ -2027,7 +2027,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966159Z"
+      "last_updated": "2026-12-30T21:26:42.961796Z"
     },
     {
       "symbol": "GBLBS",
@@ -2048,7 +2048,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966161Z"
+      "last_updated": "2026-12-30T21:26:42.961797Z"
     },
     {
       "symbol": "GCIL",
@@ -2069,7 +2069,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966163Z"
+      "last_updated": "2026-12-30T21:26:42.961798Z"
     },
     {
       "symbol": "GFCL",
@@ -2090,7 +2090,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966165Z"
+      "last_updated": "2026-12-30T21:26:42.961800Z"
     },
     {
       "symbol": "GHL",
@@ -2111,7 +2111,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966168Z"
+      "last_updated": "2026-12-30T21:26:42.961801Z"
     },
     {
       "symbol": "GIBF1",
@@ -2132,7 +2132,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966171Z"
+      "last_updated": "2026-12-30T21:26:42.961804Z"
     },
     {
       "symbol": "GLBSL",
@@ -2153,7 +2153,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966176Z"
+      "last_updated": "2026-12-30T21:26:42.961807Z"
     },
     {
       "symbol": "GLH",
@@ -2174,7 +2174,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966178Z"
+      "last_updated": "2026-12-30T21:26:42.961808Z"
     },
     {
       "symbol": "GMFIL",
@@ -2195,7 +2195,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966182Z"
+      "last_updated": "2026-12-30T21:26:42.961811Z"
     },
     {
       "symbol": "GRDBL",
@@ -2216,7 +2216,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966187Z"
+      "last_updated": "2026-12-30T21:26:42.961813Z"
     },
     {
       "symbol": "GSY",
@@ -2237,7 +2237,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966189Z"
+      "last_updated": "2026-12-30T21:26:42.961815Z"
     },
     {
       "symbol": "GUFL",
@@ -2258,7 +2258,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966191Z"
+      "last_updated": "2026-12-30T21:26:42.961816Z"
     },
     {
       "symbol": "GVL",
@@ -2279,7 +2279,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966195Z"
+      "last_updated": "2026-12-30T21:26:42.961819Z"
     },
     {
       "symbol": "H8020",
@@ -2300,7 +2300,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966197Z"
+      "last_updated": "2026-12-30T21:26:42.961820Z"
     },
     {
       "symbol": "HATHY",
@@ -2321,7 +2321,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966199Z"
+      "last_updated": "2026-12-30T21:26:42.961822Z"
     },
     {
       "symbol": "HBL",
@@ -2342,7 +2342,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966201Z"
+      "last_updated": "2026-12-30T21:26:42.961823Z"
     },
     {
       "symbol": "HDHPC",
@@ -2363,7 +2363,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966203Z"
+      "last_updated": "2026-12-30T21:26:42.961824Z"
     },
     {
       "symbol": "HDL",
@@ -2384,7 +2384,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966205Z"
+      "last_updated": "2026-12-30T21:26:42.961825Z"
     },
     {
       "symbol": "HEI",
@@ -2405,7 +2405,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966208Z"
+      "last_updated": "2026-12-30T21:26:42.961827Z"
     },
     {
       "symbol": "HFIN",
@@ -2426,7 +2426,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966212Z"
+      "last_updated": "2026-12-30T21:26:42.961829Z"
     },
     {
       "symbol": "HHL",
@@ -2447,7 +2447,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966214Z"
+      "last_updated": "2026-12-30T21:26:42.961831Z"
     },
     {
       "symbol": "HIDCL",
@@ -2468,7 +2468,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966218Z"
+      "last_updated": "2026-12-30T21:26:42.961833Z"
     },
     {
       "symbol": "HIDCLP",
@@ -2489,7 +2489,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966220Z"
+      "last_updated": "2026-12-30T21:26:42.961835Z"
     },
     {
       "symbol": "HLBSL",
@@ -2510,7 +2510,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966224Z"
+      "last_updated": "2026-12-30T21:26:42.961838Z"
     },
     {
       "symbol": "HLI",
@@ -2531,7 +2531,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966226Z"
+      "last_updated": "2026-12-30T21:26:42.961839Z"
     },
     {
       "symbol": "HLICF",
@@ -2552,7 +2552,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966228Z"
+      "last_updated": "2026-12-30T21:26:42.961840Z"
     },
     {
       "symbol": "HPPL",
@@ -2573,7 +2573,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966232Z"
+      "last_updated": "2026-12-30T21:26:42.961841Z"
     },
     {
       "symbol": "HRL",
@@ -2594,7 +2594,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966234Z"
+      "last_updated": "2026-12-30T21:26:42.961843Z"
     },
     {
       "symbol": "HURJA",
@@ -2615,7 +2615,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966236Z"
+      "last_updated": "2026-12-30T21:26:42.961844Z"
     },
     {
       "symbol": "ICFC",
@@ -2636,7 +2636,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966238Z"
+      "last_updated": "2026-12-30T21:26:42.961845Z"
     },
     {
       "symbol": "ICFCD89",
@@ -2657,7 +2657,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966242Z"
+      "last_updated": "2026-12-30T21:26:42.961848Z"
     },
     {
       "symbol": "IGI",
@@ -2678,7 +2678,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966244Z"
+      "last_updated": "2026-12-30T21:26:42.961850Z"
     },
     {
       "symbol": "IHL",
@@ -2699,7 +2699,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966247Z"
+      "last_updated": "2026-12-30T21:26:42.961851Z"
     },
     {
       "symbol": "ILBS",
@@ -2720,7 +2720,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966249Z"
+      "last_updated": "2026-12-30T21:26:42.961852Z"
     },
     {
       "symbol": "ILI",
@@ -2741,7 +2741,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966251Z"
+      "last_updated": "2026-12-30T21:26:42.961854Z"
     },
     {
       "symbol": "JBBL",
@@ -2762,7 +2762,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966254Z"
+      "last_updated": "2026-12-30T21:26:42.961855Z"
     },
     {
       "symbol": "JBLB",
@@ -2783,7 +2783,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966256Z"
+      "last_updated": "2026-12-30T21:26:42.961856Z"
     },
     {
       "symbol": "JFL",
@@ -2804,7 +2804,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966258Z"
+      "last_updated": "2026-12-30T21:26:42.961858Z"
     },
     {
       "symbol": "JHAPA",
@@ -2825,7 +2825,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966260Z"
+      "last_updated": "2026-12-30T21:26:42.961859Z"
     },
     {
       "symbol": "JOSHI",
@@ -2846,7 +2846,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966262Z"
+      "last_updated": "2026-12-30T21:26:42.961862Z"
     },
     {
       "symbol": "JSLBB",
@@ -2867,7 +2867,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966266Z"
+      "last_updated": "2026-12-30T21:26:42.961865Z"
     },
     {
       "symbol": "KAHL",
@@ -2888,7 +2888,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966268Z"
+      "last_updated": "2026-12-30T21:26:42.961866Z"
     },
     {
       "symbol": "KBL",
@@ -2909,7 +2909,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966270Z"
+      "last_updated": "2026-12-30T21:26:42.961868Z"
     },
     {
       "symbol": "KBLPO",
@@ -2930,7 +2930,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966272Z"
+      "last_updated": "2026-12-30T21:26:42.961869Z"
     },
     {
       "symbol": "KBSH",
@@ -2951,7 +2951,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966274Z"
+      "last_updated": "2026-12-30T21:26:42.961870Z"
     },
     {
       "symbol": "KDBY",
@@ -2972,7 +2972,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966276Z"
+      "last_updated": "2026-12-30T21:26:42.961871Z"
     },
     {
       "symbol": "KDL",
@@ -2993,7 +2993,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966278Z"
+      "last_updated": "2026-12-30T21:26:42.961873Z"
     },
     {
       "symbol": "KEF",
@@ -3014,7 +3014,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966280Z"
+      "last_updated": "2026-12-30T21:26:42.961874Z"
     },
     {
       "symbol": "KHPL",
@@ -3035,7 +3035,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966282Z"
+      "last_updated": "2026-12-30T21:26:42.961875Z"
     },
     {
       "symbol": "KKHC",
@@ -3056,7 +3056,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966284Z"
+      "last_updated": "2026-12-30T21:26:42.961877Z"
     },
     {
       "symbol": "KMCDB",
@@ -3077,7 +3077,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966288Z"
+      "last_updated": "2026-12-30T21:26:42.961879Z"
     },
     {
       "symbol": "KPCL",
@@ -3098,7 +3098,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966290Z"
+      "last_updated": "2026-12-30T21:26:42.961881Z"
     },
     {
       "symbol": "KSBBL",
@@ -3119,7 +3119,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966292Z"
+      "last_updated": "2026-12-30T21:26:42.961882Z"
     },
     {
       "symbol": "KSY",
@@ -3140,7 +3140,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966294Z"
+      "last_updated": "2026-12-30T21:26:42.961883Z"
     },
     {
       "symbol": "LBBL",
@@ -3161,7 +3161,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966297Z"
+      "last_updated": "2026-12-30T21:26:42.961885Z"
     },
     {
       "symbol": "LEC",
@@ -3182,7 +3182,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966299Z"
+      "last_updated": "2026-12-30T21:26:42.961886Z"
     },
     {
       "symbol": "LICN",
@@ -3203,7 +3203,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966301Z"
+      "last_updated": "2026-12-30T21:26:42.961887Z"
     },
     {
       "symbol": "LLBS",
@@ -3224,7 +3224,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966303Z"
+      "last_updated": "2026-12-30T21:26:42.961889Z"
     },
     {
       "symbol": "LSD92",
@@ -3245,7 +3245,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966305Z"
+      "last_updated": "2026-12-30T21:26:42.961890Z"
     },
     {
       "symbol": "LSH12",
@@ -3266,7 +3266,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966307Z"
+      "last_updated": "2026-12-30T21:26:42.961891Z"
     },
     {
       "symbol": "LUK",
@@ -3287,7 +3287,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966311Z"
+      "last_updated": "2026-12-30T21:26:42.961894Z"
     },
     {
       "symbol": "LVF2",
@@ -3308,7 +3308,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966313Z"
+      "last_updated": "2026-12-30T21:26:42.961895Z"
     },
     {
       "symbol": "MABEL",
@@ -3329,7 +3329,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966316Z"
+      "last_updated": "2026-12-30T21:26:42.961897Z"
     },
     {
       "symbol": "MAKAR",
@@ -3350,7 +3350,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966318Z"
+      "last_updated": "2026-12-30T21:26:42.961898Z"
     },
     {
       "symbol": "MANDU",
@@ -3371,7 +3371,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966320Z"
+      "last_updated": "2026-12-30T21:26:42.961899Z"
     },
     {
       "symbol": "MATRI",
@@ -3392,7 +3392,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966322Z"
+      "last_updated": "2026-12-30T21:26:42.961901Z"
     },
     {
       "symbol": "MBJC",
@@ -3413,7 +3413,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966324Z"
+      "last_updated": "2026-12-30T21:26:42.961902Z"
     },
     {
       "symbol": "MBL",
@@ -3434,7 +3434,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966326Z"
+      "last_updated": "2026-12-30T21:26:42.961903Z"
     },
     {
       "symbol": "MBLEF",
@@ -3455,7 +3455,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966328Z"
+      "last_updated": "2026-12-30T21:26:42.961904Z"
     },
     {
       "symbol": "MCHL",
@@ -3476,7 +3476,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966330Z"
+      "last_updated": "2026-12-30T21:26:42.961906Z"
     },
     {
       "symbol": "MDB",
@@ -3497,7 +3497,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966332Z"
+      "last_updated": "2026-12-30T21:26:42.961907Z"
     },
     {
       "symbol": "MEHL",
@@ -3518,7 +3518,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966334Z"
+      "last_updated": "2026-12-30T21:26:42.961908Z"
     },
     {
       "symbol": "MEL",
@@ -3539,7 +3539,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966336Z"
+      "last_updated": "2026-12-30T21:26:42.961910Z"
     },
     {
       "symbol": "MEN",
@@ -3560,7 +3560,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966338Z"
+      "last_updated": "2026-12-30T21:26:42.961925Z"
     },
     {
       "symbol": "MEPDL",
@@ -3581,7 +3581,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966340Z"
+      "last_updated": "2026-12-30T21:26:42.961928Z"
     },
     {
       "symbol": "MERO",
@@ -3602,7 +3602,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966342Z"
+      "last_updated": "2026-12-30T21:26:42.961930Z"
     },
     {
       "symbol": "MFIL",
@@ -3623,7 +3623,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966345Z"
+      "last_updated": "2026-12-30T21:26:42.961932Z"
     },
     {
       "symbol": "MHCL",
@@ -3644,7 +3644,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966360Z"
+      "last_updated": "2026-12-30T21:26:42.961934Z"
     },
     {
       "symbol": "MHL",
@@ -3665,7 +3665,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966362Z"
+      "last_updated": "2026-12-30T21:26:42.961935Z"
     },
     {
       "symbol": "MHNL",
@@ -3686,7 +3686,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966365Z"
+      "last_updated": "2026-12-30T21:26:42.961937Z"
     },
     {
       "symbol": "MKCL",
@@ -3707,7 +3707,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966367Z"
+      "last_updated": "2026-12-30T21:26:42.961938Z"
     },
     {
       "symbol": "MKHC",
@@ -3728,7 +3728,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966369Z"
+      "last_updated": "2026-12-30T21:26:42.961939Z"
     },
     {
       "symbol": "MKHL",
@@ -3749,7 +3749,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966371Z"
+      "last_updated": "2026-12-30T21:26:42.961941Z"
     },
     {
       "symbol": "MKJC",
@@ -3770,7 +3770,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966373Z"
+      "last_updated": "2026-12-30T21:26:42.961942Z"
     },
     {
       "symbol": "MLBBL",
@@ -3791,7 +3791,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966375Z"
+      "last_updated": "2026-12-30T21:26:42.961943Z"
     },
     {
       "symbol": "MLBL",
@@ -3812,7 +3812,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966377Z"
+      "last_updated": "2026-12-30T21:26:42.961944Z"
     },
     {
       "symbol": "MLBLPO",
@@ -3833,7 +3833,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966379Z"
+      "last_updated": "2026-12-30T21:26:42.961946Z"
     },
     {
       "symbol": "MLBSL",
@@ -3854,7 +3854,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966383Z"
+      "last_updated": "2026-12-30T21:26:42.961948Z"
     },
     {
       "symbol": "MMF1",
@@ -3875,7 +3875,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966385Z"
+      "last_updated": "2026-12-30T21:26:42.961950Z"
     },
     {
       "symbol": "MMKJL",
@@ -3896,7 +3896,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966387Z"
+      "last_updated": "2026-12-30T21:26:42.961953Z"
     },
     {
       "symbol": "MNBBL",
@@ -3917,7 +3917,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966389Z"
+      "last_updated": "2026-12-30T21:26:42.961954Z"
     },
     {
       "symbol": "MNMF1",
@@ -3938,7 +3938,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966392Z"
+      "last_updated": "2026-12-30T21:26:42.961955Z"
     },
     {
       "symbol": "MNMF2",
@@ -3959,7 +3959,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966394Z"
+      "last_updated": "2026-12-30T21:26:42.961957Z"
     },
     {
       "symbol": "MPFL",
@@ -3980,7 +3980,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966397Z"
+      "last_updated": "2026-12-30T21:26:42.961958Z"
     },
     {
       "symbol": "MSHL",
@@ -4001,7 +4001,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966399Z"
+      "last_updated": "2026-12-30T21:26:42.961959Z"
     },
     {
       "symbol": "MSLB",
@@ -4022,7 +4022,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966401Z"
+      "last_updated": "2026-12-30T21:26:42.961960Z"
     },
     {
       "symbol": "NABIL",
@@ -4043,7 +4043,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966405Z"
+      "last_updated": "2026-12-30T21:26:42.961963Z"
     },
     {
       "symbol": "NABILD2089",
@@ -4064,7 +4064,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966409Z"
+      "last_updated": "2026-12-30T21:26:42.961966Z"
     },
     {
       "symbol": "NABILD87",
@@ -4085,7 +4085,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966411Z"
+      "last_updated": "2026-12-30T21:26:42.961967Z"
     },
     {
       "symbol": "NADEP",
@@ -4106,7 +4106,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966413Z"
+      "last_updated": "2026-12-30T21:26:42.961968Z"
     },
     {
       "symbol": "NBF2",
@@ -4127,7 +4127,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966416Z"
+      "last_updated": "2026-12-30T21:26:42.961970Z"
     },
     {
       "symbol": "NBF3",
@@ -4148,7 +4148,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966418Z"
+      "last_updated": "2026-12-30T21:26:42.961971Z"
     },
     {
       "symbol": "NBL",
@@ -4169,7 +4169,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966420Z"
+      "last_updated": "2026-12-30T21:26:42.961973Z"
     },
     {
       "symbol": "NBLD85",
@@ -4190,7 +4190,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966422Z"
+      "last_updated": "2026-12-30T21:26:42.961974Z"
     },
     {
       "symbol": "NESDO",
@@ -4211,7 +4211,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966424Z"
+      "last_updated": "2026-12-30T21:26:42.961975Z"
     },
     {
       "symbol": "NFS",
@@ -4232,7 +4232,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966426Z"
+      "last_updated": "2026-12-30T21:26:42.961977Z"
     },
     {
       "symbol": "NHDL",
@@ -4253,7 +4253,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966433Z"
+      "last_updated": "2026-12-30T21:26:42.961981Z"
     },
     {
       "symbol": "NHPC",
@@ -4274,7 +4274,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966434Z"
+      "last_updated": "2026-12-30T21:26:42.961982Z"
     },
     {
       "symbol": "NIBLGF",
@@ -4295,7 +4295,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966436Z"
+      "last_updated": "2026-12-30T21:26:42.961984Z"
     },
     {
       "symbol": "NIBLSTF",
@@ -4316,7 +4316,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966437Z"
+      "last_updated": "2026-12-30T21:26:42.961985Z"
     },
     {
       "symbol": "NIBSF2",
@@ -4337,7 +4337,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966439Z"
+      "last_updated": "2026-12-30T21:26:42.961986Z"
     },
     {
       "symbol": "NICA",
@@ -4358,7 +4358,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966440Z"
+      "last_updated": "2026-12-30T21:26:42.961988Z"
     },
     {
       "symbol": "NICAD2091",
@@ -4379,7 +4379,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966442Z"
+      "last_updated": "2026-12-30T21:26:42.961989Z"
     },
     {
       "symbol": "NICBF",
@@ -4400,7 +4400,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966443Z"
+      "last_updated": "2026-12-30T21:26:42.961990Z"
     },
     {
       "symbol": "NICD88",
@@ -4421,7 +4421,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966444Z"
+      "last_updated": "2026-12-30T21:26:42.961991Z"
     },
     {
       "symbol": "NICEF",
@@ -4442,7 +4442,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966446Z"
+      "last_updated": "2026-12-30T21:26:42.961993Z"
     },
     {
       "symbol": "NICFC",
@@ -4463,7 +4463,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966448Z"
+      "last_updated": "2026-12-30T21:26:42.961996Z"
     },
     {
       "symbol": "NICGF2",
@@ -4484,7 +4484,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966450Z"
+      "last_updated": "2026-12-30T21:26:42.961997Z"
     },
     {
       "symbol": "NICL",
@@ -4505,7 +4505,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966451Z"
+      "last_updated": "2026-12-30T21:26:42.961998Z"
     },
     {
       "symbol": "NICLBSL",
@@ -4526,7 +4526,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966452Z"
+      "last_updated": "2026-12-30T21:26:42.962000Z"
     },
     {
       "symbol": "NICSF",
@@ -4547,7 +4547,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966454Z"
+      "last_updated": "2026-12-30T21:26:42.962001Z"
     },
     {
       "symbol": "NIFRA",
@@ -4568,7 +4568,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966455Z"
+      "last_updated": "2026-12-30T21:26:42.962002Z"
     },
     {
       "symbol": "NIFRAGED",
@@ -4589,7 +4589,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966456Z"
+      "last_updated": "2026-12-30T21:26:42.962004Z"
     },
     {
       "symbol": "NIL",
@@ -4610,7 +4610,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966458Z"
+      "last_updated": "2026-12-30T21:26:42.962005Z"
     },
     {
       "symbol": "NIMB",
@@ -4631,7 +4631,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966461Z"
+      "last_updated": "2026-12-30T21:26:42.962006Z"
     },
     {
       "symbol": "NIMBPO",
@@ -4652,7 +4652,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966462Z"
+      "last_updated": "2026-12-30T21:26:42.962008Z"
     },
     {
       "symbol": "NLG",
@@ -4673,7 +4673,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966465Z"
+      "last_updated": "2026-12-30T21:26:42.962010Z"
     },
     {
       "symbol": "NLIC",
@@ -4694,7 +4694,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966466Z"
+      "last_updated": "2026-12-30T21:26:42.962012Z"
     },
     {
       "symbol": "NLICL",
@@ -4715,7 +4715,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966468Z"
+      "last_updated": "2026-12-30T21:26:42.962013Z"
     },
     {
       "symbol": "NMB",
@@ -4736,7 +4736,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966469Z"
+      "last_updated": "2026-12-30T21:26:42.962015Z"
     },
     {
       "symbol": "NMBHF2",
@@ -4757,7 +4757,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966470Z"
+      "last_updated": "2026-12-30T21:26:42.962016Z"
     },
     {
       "symbol": "NMBMF",
@@ -4778,7 +4778,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966472Z"
+      "last_updated": "2026-12-30T21:26:42.962017Z"
     },
     {
       "symbol": "NMFBS",
@@ -4799,7 +4799,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966473Z"
+      "last_updated": "2026-12-30T21:26:42.962019Z"
     },
     {
       "symbol": "NMIC",
@@ -4820,7 +4820,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966474Z"
+      "last_updated": "2026-12-30T21:26:42.962020Z"
     },
     {
       "symbol": "NMLBBL",
@@ -4841,7 +4841,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966476Z"
+      "last_updated": "2026-12-30T21:26:42.962021Z"
     },
     {
       "symbol": "NRIC",
@@ -4862,7 +4862,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966477Z"
+      "last_updated": "2026-12-30T21:26:42.962022Z"
     },
     {
       "symbol": "NRM",
@@ -4883,7 +4883,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966478Z"
+      "last_updated": "2026-12-30T21:26:42.962024Z"
     },
     {
       "symbol": "NRN",
@@ -4904,7 +4904,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966480Z"
+      "last_updated": "2026-12-30T21:26:42.962027Z"
     },
     {
       "symbol": "NSIF2",
@@ -4925,7 +4925,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966481Z"
+      "last_updated": "2026-12-30T21:26:42.962028Z"
     },
     {
       "symbol": "NSY",
@@ -4946,7 +4946,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966482Z"
+      "last_updated": "2026-12-30T21:26:42.962029Z"
     },
     {
       "symbol": "NTC",
@@ -4967,7 +4967,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966484Z"
+      "last_updated": "2026-12-30T21:26:42.962031Z"
     },
     {
       "symbol": "NUBL",
@@ -4988,7 +4988,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966485Z"
+      "last_updated": "2026-12-30T21:26:42.962032Z"
     },
     {
       "symbol": "NWCL",
@@ -5009,7 +5009,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966486Z"
+      "last_updated": "2026-12-30T21:26:42.962033Z"
     },
     {
       "symbol": "NYADI",
@@ -5030,7 +5030,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966488Z"
+      "last_updated": "2026-12-30T21:26:42.962034Z"
     },
     {
       "symbol": "OHL",
@@ -5051,7 +5051,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966489Z"
+      "last_updated": "2026-12-30T21:26:42.962036Z"
     },
     {
       "symbol": "OMPL",
@@ -5072,7 +5072,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966490Z"
+      "last_updated": "2026-12-30T21:26:42.962037Z"
     },
     {
       "symbol": "PBD84",
@@ -5093,7 +5093,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966491Z"
+      "last_updated": "2026-12-30T21:26:42.962038Z"
     },
     {
       "symbol": "PBD93",
@@ -5114,7 +5114,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966493Z"
+      "last_updated": "2026-12-30T21:26:42.962040Z"
     },
     {
       "symbol": "PBLD84",
@@ -5135,7 +5135,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966494Z"
+      "last_updated": "2026-12-30T21:26:42.962041Z"
     },
     {
       "symbol": "PBLD87",
@@ -5156,7 +5156,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966495Z"
+      "last_updated": "2026-12-30T21:26:42.962042Z"
     },
     {
       "symbol": "PCBL",
@@ -5177,7 +5177,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966497Z"
+      "last_updated": "2026-12-30T21:26:42.962043Z"
     },
     {
       "symbol": "PCBLP",
@@ -5198,7 +5198,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966498Z"
+      "last_updated": "2026-12-30T21:26:42.962045Z"
     },
     {
       "symbol": "PCIL",
@@ -5219,7 +5219,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966499Z"
+      "last_updated": "2026-12-30T21:26:42.962046Z"
     },
     {
       "symbol": "PFL",
@@ -5240,7 +5240,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966501Z"
+      "last_updated": "2026-12-30T21:26:42.962047Z"
     },
     {
       "symbol": "PHCL",
@@ -5261,7 +5261,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966502Z"
+      "last_updated": "2026-12-30T21:26:42.962049Z"
     },
     {
       "symbol": "PMHPL",
@@ -5282,7 +5282,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966503Z"
+      "last_updated": "2026-12-30T21:26:42.962050Z"
     },
     {
       "symbol": "PMLI",
@@ -5303,7 +5303,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966505Z"
+      "last_updated": "2026-12-30T21:26:42.962051Z"
     },
     {
       "symbol": "PPCL",
@@ -5324,7 +5324,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966506Z"
+      "last_updated": "2026-12-30T21:26:42.962052Z"
     },
     {
       "symbol": "PPL",
@@ -5345,7 +5345,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966507Z"
+      "last_updated": "2026-12-30T21:26:42.962054Z"
     },
     {
       "symbol": "PRIN",
@@ -5366,7 +5366,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966509Z"
+      "last_updated": "2026-12-30T21:26:42.962055Z"
     },
     {
       "symbol": "PROFL",
@@ -5387,7 +5387,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966510Z"
+      "last_updated": "2026-12-30T21:26:42.962057Z"
     },
     {
       "symbol": "PRSF",
@@ -5408,7 +5408,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966511Z"
+      "last_updated": "2026-12-30T21:26:42.962058Z"
     },
     {
       "symbol": "PRVU",
@@ -5429,7 +5429,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966513Z"
+      "last_updated": "2026-12-30T21:26:42.962059Z"
     },
     {
       "symbol": "PSF",
@@ -5450,7 +5450,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966514Z"
+      "last_updated": "2026-12-30T21:26:42.962060Z"
     },
     {
       "symbol": "RADHI",
@@ -5471,7 +5471,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966517Z"
+      "last_updated": "2026-12-30T21:26:42.962063Z"
     },
     {
       "symbol": "RAWA",
@@ -5492,7 +5492,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966518Z"
+      "last_updated": "2026-12-30T21:26:42.962064Z"
     },
     {
       "symbol": "RBBD2088",
@@ -5513,7 +5513,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966520Z"
+      "last_updated": "2026-12-30T21:26:42.962066Z"
     },
     {
       "symbol": "RBBD83",
@@ -5534,7 +5534,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966521Z"
+      "last_updated": "2026-12-30T21:26:42.962067Z"
     },
     {
       "symbol": "RBBD89",
@@ -5555,7 +5555,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966522Z"
+      "last_updated": "2026-12-30T21:26:42.962068Z"
     },
     {
       "symbol": "RBBF40",
@@ -5576,7 +5576,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966523Z"
+      "last_updated": "2026-12-30T21:26:42.962070Z"
     },
     {
       "symbol": "RBCL",
@@ -5597,7 +5597,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966525Z"
+      "last_updated": "2026-12-30T21:26:42.962071Z"
     },
     {
       "symbol": "RBCLPO",
@@ -5618,7 +5618,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966526Z"
+      "last_updated": "2026-12-30T21:26:42.962072Z"
     },
     {
       "symbol": "RFPL",
@@ -5639,7 +5639,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966527Z"
+      "last_updated": "2026-12-30T21:26:42.962073Z"
     },
     {
       "symbol": "RHGCL",
@@ -5660,7 +5660,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966529Z"
+      "last_updated": "2026-12-30T21:26:42.962075Z"
     },
     {
       "symbol": "RHPL",
@@ -5681,7 +5681,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966535Z"
+      "last_updated": "2026-12-30T21:26:42.962076Z"
     },
     {
       "symbol": "RIDI",
@@ -5702,7 +5702,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966537Z"
+      "last_updated": "2026-12-30T21:26:42.962079Z"
     },
     {
       "symbol": "RLFL",
@@ -5723,7 +5723,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966540Z"
+      "last_updated": "2026-12-30T21:26:42.962082Z"
     },
     {
       "symbol": "RMF1",
@@ -5744,7 +5744,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966541Z"
+      "last_updated": "2026-12-30T21:26:42.962083Z"
     },
     {
       "symbol": "RNLI",
@@ -5765,7 +5765,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966543Z"
+      "last_updated": "2026-12-30T21:26:42.962084Z"
     },
     {
       "symbol": "RSDC",
@@ -5786,7 +5786,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966544Z"
+      "last_updated": "2026-12-30T21:26:42.962085Z"
     },
     {
       "symbol": "RSML",
@@ -5807,7 +5807,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966546Z"
+      "last_updated": "2026-12-30T21:26:42.962087Z"
     },
     {
       "symbol": "RSY",
@@ -5828,7 +5828,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966547Z"
+      "last_updated": "2026-12-30T21:26:42.962088Z"
     },
     {
       "symbol": "RSY2",
@@ -5849,7 +5849,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966548Z"
+      "last_updated": "2026-12-30T21:26:42.962089Z"
     },
     {
       "symbol": "RURU",
@@ -5870,7 +5870,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966550Z"
+      "last_updated": "2026-12-30T21:26:42.962091Z"
     },
     {
       "symbol": "SADBL",
@@ -5891,7 +5891,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966554Z"
+      "last_updated": "2026-12-30T21:26:42.962095Z"
     },
     {
       "symbol": "SAEF2",
@@ -5912,7 +5912,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966555Z"
+      "last_updated": "2026-12-30T21:26:42.962098Z"
     },
     {
       "symbol": "SAGAR",
@@ -5933,7 +5933,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966557Z"
+      "last_updated": "2026-12-30T21:26:42.962099Z"
     },
     {
       "symbol": "SAGF",
@@ -5954,7 +5954,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966558Z"
+      "last_updated": "2026-12-30T21:26:42.962100Z"
     },
     {
       "symbol": "SAHAS",
@@ -5975,7 +5975,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966559Z"
+      "last_updated": "2026-12-30T21:26:42.962102Z"
     },
     {
       "symbol": "SAIL",
@@ -5996,7 +5996,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966561Z"
+      "last_updated": "2026-12-30T21:26:42.962103Z"
     },
     {
       "symbol": "SALICO",
@@ -6017,7 +6017,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966562Z"
+      "last_updated": "2026-12-30T21:26:42.962104Z"
     },
     {
       "symbol": "SANIMA",
@@ -6038,7 +6038,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966563Z"
+      "last_updated": "2026-12-30T21:26:42.962105Z"
     },
     {
       "symbol": "SANVI",
@@ -6059,7 +6059,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966565Z"
+      "last_updated": "2026-12-30T21:26:42.962107Z"
     },
     {
       "symbol": "SAPDBL",
@@ -6080,7 +6080,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966568Z"
+      "last_updated": "2026-12-30T21:26:42.962110Z"
     },
     {
       "symbol": "SARBTM",
@@ -6101,7 +6101,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966570Z"
+      "last_updated": "2026-12-30T21:26:42.962112Z"
     },
     {
       "symbol": "SBCF",
@@ -6122,7 +6122,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966572Z"
+      "last_updated": "2026-12-30T21:26:42.962114Z"
     },
     {
       "symbol": "SBI",
@@ -6143,7 +6143,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966573Z"
+      "last_updated": "2026-12-30T21:26:42.962115Z"
     },
     {
       "symbol": "SBIBD86",
@@ -6164,7 +6164,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966574Z"
+      "last_updated": "2026-12-30T21:26:42.962116Z"
     },
     {
       "symbol": "SBID2090",
@@ -6185,7 +6185,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966576Z"
+      "last_updated": "2026-12-30T21:26:42.962118Z"
     },
     {
       "symbol": "SBID83",
@@ -6206,7 +6206,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966577Z"
+      "last_updated": "2026-12-30T21:26:42.962119Z"
     },
     {
       "symbol": "SBL",
@@ -6227,7 +6227,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966578Z"
+      "last_updated": "2026-12-30T21:26:42.962120Z"
     },
     {
       "symbol": "SBLD89",
@@ -6248,7 +6248,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966582Z"
+      "last_updated": "2026-12-30T21:26:42.962128Z"
     },
     {
       "symbol": "SCB",
@@ -6269,7 +6269,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966584Z"
+      "last_updated": "2026-12-30T21:26:42.962129Z"
     },
     {
       "symbol": "SEF",
@@ -6290,7 +6290,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966585Z"
+      "last_updated": "2026-12-30T21:26:42.962130Z"
     },
     {
       "symbol": "SEF2",
@@ -6311,7 +6311,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966586Z"
+      "last_updated": "2026-12-30T21:26:42.962132Z"
     },
     {
       "symbol": "SFEF",
@@ -6332,7 +6332,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966588Z"
+      "last_updated": "2026-12-30T21:26:42.962133Z"
     },
     {
       "symbol": "SGHC",
@@ -6353,7 +6353,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966589Z"
+      "last_updated": "2026-12-30T21:26:42.962134Z"
     },
     {
       "symbol": "SGHL",
@@ -6374,7 +6374,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966590Z"
+      "last_updated": "2026-12-30T21:26:42.962135Z"
     },
     {
       "symbol": "SGIC",
@@ -6395,7 +6395,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966592Z"
+      "last_updated": "2026-12-30T21:26:42.962137Z"
     },
     {
       "symbol": "SHEL",
@@ -6416,7 +6416,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966593Z"
+      "last_updated": "2026-12-30T21:26:42.962138Z"
     },
     {
       "symbol": "SHINE",
@@ -6437,7 +6437,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966594Z"
+      "last_updated": "2026-12-30T21:26:42.962139Z"
     },
     {
       "symbol": "SHINED",
@@ -6458,7 +6458,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966596Z"
+      "last_updated": "2026-12-30T21:26:42.962141Z"
     },
     {
       "symbol": "SHIVM",
@@ -6479,7 +6479,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966597Z"
+      "last_updated": "2026-12-30T21:26:42.962142Z"
     },
     {
       "symbol": "SHL",
@@ -6500,7 +6500,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966598Z"
+      "last_updated": "2026-12-30T21:26:42.962143Z"
     },
     {
       "symbol": "SHLB",
@@ -6521,7 +6521,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966600Z"
+      "last_updated": "2026-12-30T21:26:42.962145Z"
     },
     {
       "symbol": "SHPC",
@@ -6542,7 +6542,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966601Z"
+      "last_updated": "2026-12-30T21:26:42.962146Z"
     },
     {
       "symbol": "SICL",
@@ -6563,7 +6563,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966602Z"
+      "last_updated": "2026-12-30T21:26:42.962147Z"
     },
     {
       "symbol": "SIFC",
@@ -6584,7 +6584,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966603Z"
+      "last_updated": "2026-12-30T21:26:42.962148Z"
     },
     {
       "symbol": "SIGS2",
@@ -6605,7 +6605,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966605Z"
+      "last_updated": "2026-12-30T21:26:42.962150Z"
     },
     {
       "symbol": "SIGS3",
@@ -6626,7 +6626,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966606Z"
+      "last_updated": "2026-12-30T21:26:42.962151Z"
     },
     {
       "symbol": "SIKLES",
@@ -6647,7 +6647,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966607Z"
+      "last_updated": "2026-12-30T21:26:42.962152Z"
     },
     {
       "symbol": "SIPD",
@@ -6668,7 +6668,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966611Z"
+      "last_updated": "2026-12-30T21:26:42.962155Z"
     },
     {
       "symbol": "SJCL",
@@ -6689,7 +6689,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966613Z"
+      "last_updated": "2026-12-30T21:26:42.962156Z"
     },
     {
       "symbol": "SJLIC",
@@ -6710,7 +6710,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966614Z"
+      "last_updated": "2026-12-30T21:26:42.962157Z"
     },
     {
       "symbol": "SKBBL",
@@ -6731,7 +6731,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966615Z"
+      "last_updated": "2026-12-30T21:26:42.962159Z"
     },
     {
       "symbol": "SKHL",
@@ -6752,7 +6752,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966618Z"
+      "last_updated": "2026-12-30T21:26:42.962161Z"
     },
     {
       "symbol": "SLBBL",
@@ -6773,7 +6773,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966619Z"
+      "last_updated": "2026-12-30T21:26:42.962163Z"
     },
     {
       "symbol": "SLBBLP",
@@ -6794,7 +6794,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966621Z"
+      "last_updated": "2026-12-30T21:26:42.962164Z"
     },
     {
       "symbol": "SLBSL",
@@ -6815,7 +6815,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966622Z"
+      "last_updated": "2026-12-30T21:26:42.962165Z"
     },
     {
       "symbol": "SLCF",
@@ -6836,7 +6836,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966624Z"
+      "last_updated": "2026-12-30T21:26:42.962167Z"
     },
     {
       "symbol": "SMATA",
@@ -6857,7 +6857,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966625Z"
+      "last_updated": "2026-12-30T21:26:42.962168Z"
     },
     {
       "symbol": "SMB",
@@ -6878,7 +6878,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966626Z"
+      "last_updated": "2026-12-30T21:26:42.962169Z"
     },
     {
       "symbol": "SMFBS",
@@ -6899,7 +6899,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966628Z"
+      "last_updated": "2026-12-30T21:26:42.962172Z"
     },
     {
       "symbol": "SMH",
@@ -6920,7 +6920,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966629Z"
+      "last_updated": "2026-12-30T21:26:42.962174Z"
     },
     {
       "symbol": "SMHL",
@@ -6941,7 +6941,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966630Z"
+      "last_updated": "2026-12-30T21:26:42.962175Z"
     },
     {
       "symbol": "SMJC",
@@ -6962,7 +6962,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966632Z"
+      "last_updated": "2026-12-30T21:26:42.962176Z"
     },
     {
       "symbol": "SMPDA",
@@ -6983,7 +6983,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966633Z"
+      "last_updated": "2026-12-30T21:26:42.962177Z"
     },
     {
       "symbol": "SNLI",
@@ -7004,7 +7004,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966634Z"
+      "last_updated": "2026-12-30T21:26:42.962179Z"
     },
     {
       "symbol": "SNORL",
@@ -7025,7 +7025,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966635Z"
+      "last_updated": "2026-12-30T21:26:42.962180Z"
     },
     {
       "symbol": "SOHL",
@@ -7046,7 +7046,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966637Z"
+      "last_updated": "2026-12-30T21:26:42.962181Z"
     },
     {
       "symbol": "SONA",
@@ -7067,7 +7067,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966638Z"
+      "last_updated": "2026-12-30T21:26:42.962183Z"
     },
     {
       "symbol": "SOPL",
@@ -7088,7 +7088,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966639Z"
+      "last_updated": "2026-12-30T21:26:42.962184Z"
     },
     {
       "symbol": "SPC",
@@ -7109,7 +7109,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966641Z"
+      "last_updated": "2026-12-30T21:26:42.962185Z"
     },
     {
       "symbol": "SPDL",
@@ -7130,7 +7130,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966642Z"
+      "last_updated": "2026-12-30T21:26:42.962186Z"
     },
     {
       "symbol": "SPHL",
@@ -7151,7 +7151,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966643Z"
+      "last_updated": "2026-12-30T21:26:42.962188Z"
     },
     {
       "symbol": "SPIL",
@@ -7172,7 +7172,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966645Z"
+      "last_updated": "2026-12-30T21:26:42.962189Z"
     },
     {
       "symbol": "SPL",
@@ -7193,7 +7193,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966646Z"
+      "last_updated": "2026-12-30T21:26:42.962190Z"
     },
     {
       "symbol": "SRLI",
@@ -7214,7 +7214,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966647Z"
+      "last_updated": "2026-12-30T21:26:42.962192Z"
     },
     {
       "symbol": "SSHL",
@@ -7235,7 +7235,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966648Z"
+      "last_updated": "2026-12-30T21:26:42.962193Z"
     },
     {
       "symbol": "STC",
@@ -7256,7 +7256,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966651Z"
+      "last_updated": "2026-12-30T21:26:42.962196Z"
     },
     {
       "symbol": "SWASTIK",
@@ -7277,7 +7277,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966653Z"
+      "last_updated": "2026-12-30T21:26:42.962197Z"
     },
     {
       "symbol": "SWBBL",
@@ -7298,7 +7298,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966654Z"
+      "last_updated": "2026-12-30T21:26:42.962199Z"
     },
     {
       "symbol": "SWMF",
@@ -7319,7 +7319,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966655Z"
+      "last_updated": "2026-12-30T21:26:42.962200Z"
     },
     {
       "symbol": "TAMOR",
@@ -7340,7 +7340,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966658Z"
+      "last_updated": "2026-12-30T21:26:42.962203Z"
     },
     {
       "symbol": "TPC",
@@ -7361,7 +7361,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966659Z"
+      "last_updated": "2026-12-30T21:26:42.962204Z"
     },
     {
       "symbol": "TPKHL",
@@ -7382,7 +7382,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966660Z"
+      "last_updated": "2026-12-30T21:26:42.962205Z"
     },
     {
       "symbol": "TRH",
@@ -7403,7 +7403,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966662Z"
+      "last_updated": "2026-12-30T21:26:42.962206Z"
     },
     {
       "symbol": "TSHL",
@@ -7424,7 +7424,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966663Z"
+      "last_updated": "2026-12-30T21:26:42.962208Z"
     },
     {
       "symbol": "TTL",
@@ -7445,7 +7445,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966666Z"
+      "last_updated": "2026-12-30T21:26:42.962211Z"
     },
     {
       "symbol": "TVCL",
@@ -7466,7 +7466,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966667Z"
+      "last_updated": "2026-12-30T21:26:42.962212Z"
     },
     {
       "symbol": "UAIL",
@@ -7487,7 +7487,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966668Z"
+      "last_updated": "2026-12-30T21:26:42.962213Z"
     },
     {
       "symbol": "UHEWA",
@@ -7508,7 +7508,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966670Z"
+      "last_updated": "2026-12-30T21:26:42.962215Z"
     },
     {
       "symbol": "ULBSL",
@@ -7529,7 +7529,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966671Z"
+      "last_updated": "2026-12-30T21:26:42.962216Z"
     },
     {
       "symbol": "ULHC",
@@ -7550,7 +7550,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966672Z"
+      "last_updated": "2026-12-30T21:26:42.962217Z"
     },
     {
       "symbol": "UMHL",
@@ -7571,7 +7571,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966674Z"
+      "last_updated": "2026-12-30T21:26:42.962219Z"
     },
     {
       "symbol": "UMRH",
@@ -7592,7 +7592,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966675Z"
+      "last_updated": "2026-12-30T21:26:42.962220Z"
     },
     {
       "symbol": "UNHPL",
@@ -7613,7 +7613,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966676Z"
+      "last_updated": "2026-12-30T21:26:42.962221Z"
     },
     {
       "symbol": "UNL",
@@ -7634,7 +7634,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966678Z"
+      "last_updated": "2026-12-30T21:26:42.962222Z"
     },
     {
       "symbol": "UNLB",
@@ -7655,7 +7655,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966680Z"
+      "last_updated": "2026-12-30T21:26:42.962225Z"
     },
     {
       "symbol": "UPCL",
@@ -7676,7 +7676,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966682Z"
+      "last_updated": "2026-12-30T21:26:42.962227Z"
     },
     {
       "symbol": "UPPER",
@@ -7697,7 +7697,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966685Z"
+      "last_updated": "2026-12-30T21:26:42.962228Z"
     },
     {
       "symbol": "USHEC",
@@ -7718,7 +7718,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966686Z"
+      "last_updated": "2026-12-30T21:26:42.962230Z"
     },
     {
       "symbol": "USHL",
@@ -7739,7 +7739,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966688Z"
+      "last_updated": "2026-12-30T21:26:42.962231Z"
     },
     {
       "symbol": "VLBS",
@@ -7760,7 +7760,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966690Z"
+      "last_updated": "2026-12-30T21:26:42.962233Z"
     },
     {
       "symbol": "VLUCL",
@@ -7781,7 +7781,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966692Z"
+      "last_updated": "2026-12-30T21:26:42.962235Z"
     },
     {
       "symbol": "YMHL",
@@ -7802,7 +7802,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966693Z"
+      "last_updated": "2026-12-30T21:26:42.962236Z"
     },
     {
       "symbol": "1",
@@ -7821,7 +7821,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966703Z"
+      "last_updated": "2026-12-30T21:26:42.962246Z"
     },
     {
       "symbol": "2",
@@ -7840,7 +7840,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966707Z"
+      "last_updated": "2026-12-30T21:26:42.962250Z"
     },
     {
       "symbol": "3",
@@ -7859,7 +7859,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966709Z"
+      "last_updated": "2026-12-30T21:26:42.962252Z"
     },
     {
       "symbol": "4",
@@ -7878,7 +7878,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966711Z"
+      "last_updated": "2026-12-30T21:26:42.962254Z"
     },
     {
       "symbol": "5",
@@ -7897,7 +7897,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966713Z"
+      "last_updated": "2026-12-30T21:26:42.962255Z"
     },
     {
       "symbol": "8",
@@ -7916,7 +7916,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966722Z"
+      "last_updated": "2026-12-30T21:26:42.962264Z"
     },
     {
       "symbol": "9",
@@ -7935,7 +7935,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966724Z"
+      "last_updated": "2026-12-30T21:26:42.962266Z"
     },
     {
       "symbol": "11",
@@ -7954,7 +7954,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966728Z"
+      "last_updated": "2026-12-30T21:26:42.962270Z"
     },
     {
       "symbol": "12",
@@ -7973,7 +7973,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966730Z"
+      "last_updated": "2026-12-30T21:26:42.962273Z"
     },
     {
       "symbol": "13",
@@ -7992,7 +7992,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966731Z"
+      "last_updated": "2026-12-30T21:26:42.962275Z"
     },
     {
       "symbol": "14",
@@ -8011,7 +8011,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966733Z"
+      "last_updated": "2026-12-30T21:26:42.962277Z"
     },
     {
       "symbol": "16",
@@ -8030,7 +8030,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966738Z"
+      "last_updated": "2026-12-30T21:26:42.962281Z"
     },
     {
       "symbol": "17",
@@ -8049,7 +8049,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966739Z"
+      "last_updated": "2026-12-30T21:26:42.962283Z"
     },
     {
       "symbol": "18",
@@ -8068,7 +8068,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966741Z"
+      "last_updated": "2026-12-30T21:26:42.962285Z"
     },
     {
       "symbol": "26",
@@ -8087,7 +8087,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966758Z"
+      "last_updated": "2026-12-30T21:26:42.962304Z"
     },
     {
       "symbol": "27",
@@ -8106,7 +8106,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966760Z"
+      "last_updated": "2026-12-30T21:26:42.962305Z"
     },
     {
       "symbol": "29",
@@ -8125,7 +8125,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966764Z"
+      "last_updated": "2026-12-30T21:26:42.962309Z"
     },
     {
       "symbol": "31",
@@ -8144,7 +8144,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966768Z"
+      "last_updated": "2026-12-30T21:26:42.962313Z"
     },
     {
       "symbol": "32",
@@ -8163,7 +8163,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966771Z"
+      "last_updated": "2026-12-30T21:26:42.962317Z"
     },
     {
       "symbol": "33",
@@ -8182,7 +8182,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966773Z"
+      "last_updated": "2026-12-30T21:26:42.962319Z"
     },
     {
       "symbol": "36",
@@ -8201,7 +8201,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966779Z"
+      "last_updated": "2026-12-30T21:26:42.962325Z"
     },
     {
       "symbol": "37",
@@ -8220,7 +8220,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966781Z"
+      "last_updated": "2026-12-30T21:26:42.962327Z"
     },
     {
       "symbol": "38",
@@ -8239,7 +8239,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966783Z"
+      "last_updated": "2026-12-30T21:26:42.962329Z"
     },
     {
       "symbol": "42",
@@ -8258,7 +8258,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966793Z"
+      "last_updated": "2026-12-30T21:26:42.962338Z"
     },
     {
       "symbol": "44",
@@ -8277,7 +8277,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966800Z"
+      "last_updated": "2026-12-30T21:26:42.962342Z"
     },
     {
       "symbol": "45",
@@ -8296,7 +8296,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966804Z"
+      "last_updated": "2026-12-30T21:26:42.962344Z"
     },
     {
       "symbol": "46",
@@ -8315,7 +8315,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966807Z"
+      "last_updated": "2026-12-30T21:26:42.962346Z"
     },
     {
       "symbol": "47",
@@ -8334,7 +8334,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966810Z"
+      "last_updated": "2026-12-30T21:26:42.962348Z"
     },
     {
       "symbol": "48",
@@ -8353,7 +8353,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966812Z"
+      "last_updated": "2026-12-30T21:26:42.962349Z"
     },
     {
       "symbol": "49",
@@ -8372,7 +8372,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966815Z"
+      "last_updated": "2026-12-30T21:26:42.962351Z"
     },
     {
       "symbol": "51",
@@ -8391,7 +8391,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966820Z"
+      "last_updated": "2026-12-30T21:26:42.962355Z"
     },
     {
       "symbol": "52",
@@ -8410,7 +8410,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966824Z"
+      "last_updated": "2026-12-30T21:26:42.962358Z"
     },
     {
       "symbol": "53",
@@ -8429,7 +8429,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966826Z"
+      "last_updated": "2026-12-30T21:26:42.962360Z"
     },
     {
       "symbol": "56",
@@ -8448,7 +8448,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966833Z"
+      "last_updated": "2026-12-30T21:26:42.962367Z"
     },
     {
       "symbol": "57",
@@ -8467,7 +8467,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966835Z"
+      "last_updated": "2026-12-30T21:26:42.962369Z"
     },
     {
       "symbol": "58",
@@ -8486,7 +8486,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966837Z"
+      "last_updated": "2026-12-30T21:26:42.962371Z"
     },
     {
       "symbol": "59",
@@ -8505,7 +8505,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966838Z"
+      "last_updated": "2026-12-30T21:26:42.962372Z"
     },
     {
       "symbol": "60",
@@ -8524,7 +8524,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966840Z"
+      "last_updated": "2026-12-30T21:26:42.962374Z"
     },
     {
       "symbol": "61",
@@ -8543,7 +8543,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966842Z"
+      "last_updated": "2026-12-30T21:26:42.962376Z"
     },
     {
       "symbol": "62",
@@ -8562,7 +8562,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966845Z"
+      "last_updated": "2026-12-30T21:26:42.962379Z"
     },
     {
       "symbol": "63",
@@ -8581,7 +8581,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966847Z"
+      "last_updated": "2026-12-30T21:26:42.962381Z"
     },
     {
       "symbol": "65",
@@ -8600,7 +8600,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966851Z"
+      "last_updated": "2026-12-30T21:26:42.962385Z"
     },
     {
       "symbol": "67",
@@ -8619,7 +8619,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966855Z"
+      "last_updated": "2026-12-30T21:26:42.962389Z"
     },
     {
       "symbol": "68",
@@ -8638,7 +8638,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966857Z"
+      "last_updated": "2026-12-30T21:26:42.962390Z"
     },
     {
       "symbol": "69",
@@ -8657,7 +8657,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966858Z"
+      "last_updated": "2026-12-30T21:26:42.962392Z"
     },
     {
       "symbol": "72",
@@ -8676,7 +8676,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966866Z"
+      "last_updated": "2026-12-30T21:26:42.962399Z"
     },
     {
       "symbol": "74",
@@ -8695,7 +8695,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966871Z"
+      "last_updated": "2026-12-30T21:26:42.962405Z"
     },
     {
       "symbol": "75",
@@ -8714,7 +8714,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966873Z"
+      "last_updated": "2026-12-30T21:26:42.962406Z"
     },
     {
       "symbol": "76",
@@ -8733,7 +8733,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966875Z"
+      "last_updated": "2026-12-30T21:26:42.962408Z"
     },
     {
       "symbol": "77",
@@ -8752,7 +8752,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966876Z"
+      "last_updated": "2026-12-30T21:26:42.962410Z"
     },
     {
       "symbol": "78",
@@ -8771,7 +8771,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966878Z"
+      "last_updated": "2026-12-30T21:26:42.962412Z"
     },
     {
       "symbol": "81",
@@ -8790,7 +8790,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966885Z"
+      "last_updated": "2026-12-30T21:26:42.962418Z"
     },
     {
       "symbol": "83",
@@ -8809,7 +8809,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966890Z"
+      "last_updated": "2026-12-30T21:26:42.962424Z"
     },
     {
       "symbol": "84",
@@ -8828,7 +8828,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966892Z"
+      "last_updated": "2026-12-30T21:26:42.962426Z"
     },
     {
       "symbol": "86",
@@ -8847,7 +8847,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966896Z"
+      "last_updated": "2026-12-30T21:26:42.962430Z"
     },
     {
       "symbol": "88",
@@ -8866,7 +8866,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966900Z"
+      "last_updated": "2026-12-30T21:26:42.962434Z"
     },
     {
       "symbol": "89",
@@ -8885,7 +8885,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966902Z"
+      "last_updated": "2026-12-30T21:26:42.962436Z"
     },
     {
       "symbol": "90",
@@ -8904,7 +8904,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966904Z"
+      "last_updated": "2026-12-30T21:26:42.962437Z"
     },
     {
       "symbol": "91",
@@ -8923,7 +8923,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966906Z"
+      "last_updated": "2026-12-30T21:26:42.962439Z"
     },
     {
       "symbol": "92",
@@ -8942,7 +8942,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966912Z"
+      "last_updated": "2026-12-30T21:26:42.962443Z"
     },
     {
       "symbol": "93",
@@ -8961,7 +8961,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966915Z"
+      "last_updated": "2026-12-30T21:26:42.962444Z"
     },
     {
       "symbol": "94",
@@ -8980,7 +8980,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966918Z"
+      "last_updated": "2026-12-30T21:26:42.962446Z"
     },
     {
       "symbol": "98",
@@ -8999,7 +8999,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 3,
-      "last_updated": "2026-12-29T18:05:37.966930Z"
+      "last_updated": "2026-12-30T21:26:42.962454Z"
     },
     {
       "symbol": "ALBSL",
@@ -9020,7 +9020,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966044Z"
+      "last_updated": "2026-12-30T21:26:42.961701Z"
     },
     {
       "symbol": "CREST",
@@ -9041,7 +9041,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966101Z"
+      "last_updated": "2026-12-30T21:26:42.961758Z"
     },
     {
       "symbol": "CYCL",
@@ -9062,7 +9062,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966107Z"
+      "last_updated": "2026-12-30T21:26:42.961761Z"
     },
     {
       "symbol": "GILB",
@@ -9083,7 +9083,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966174Z"
+      "last_updated": "2026-12-30T21:26:42.961805Z"
     },
     {
       "symbol": "GMFBS",
@@ -9104,7 +9104,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966180Z"
+      "last_updated": "2026-12-30T21:26:42.961809Z"
     },
     {
       "symbol": "GMLI",
@@ -9125,7 +9125,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966184Z"
+      "last_updated": "2026-12-30T21:26:42.961812Z"
     },
     {
       "symbol": "HEIP",
@@ -9146,7 +9146,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966210Z"
+      "last_updated": "2026-12-30T21:26:42.961828Z"
     },
     {
       "symbol": "HIMSTAR",
@@ -9167,7 +9167,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966222Z"
+      "last_updated": "2026-12-30T21:26:42.961836Z"
     },
     {
       "symbol": "LSL",
@@ -9188,7 +9188,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966309Z"
+      "last_updated": "2026-12-30T21:26:42.961893Z"
     },
     {
       "symbol": "MLBS",
@@ -9209,7 +9209,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966381Z"
+      "last_updated": "2026-12-30T21:26:42.961947Z"
     },
     {
       "symbol": "NABBC",
@@ -9230,7 +9230,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966403Z"
+      "last_updated": "2026-12-30T21:26:42.961962Z"
     },
     {
       "symbol": "NGPL",
@@ -9251,7 +9251,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966429Z"
+      "last_updated": "2026-12-30T21:26:42.961978Z"
     },
     {
       "symbol": "PURE",
@@ -9272,7 +9272,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966516Z"
+      "last_updated": "2026-12-30T21:26:42.962062Z"
     },
     {
       "symbol": "RLEL",
@@ -9293,7 +9293,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966539Z"
+      "last_updated": "2026-12-30T21:26:42.962080Z"
     },
     {
       "symbol": "SABBL",
@@ -9314,7 +9314,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966553Z"
+      "last_updated": "2026-12-30T21:26:42.962093Z"
     },
     {
       "symbol": "SAPIL",
@@ -9335,7 +9335,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966569Z"
+      "last_updated": "2026-12-30T21:26:42.962111Z"
     },
     {
       "symbol": "SBLD2091",
@@ -9356,7 +9356,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966580Z"
+      "last_updated": "2026-12-30T21:26:42.962122Z"
     },
     {
       "symbol": "SINDU",
@@ -9377,7 +9377,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966610Z"
+      "last_updated": "2026-12-30T21:26:42.962154Z"
     },
     {
       "symbol": "SKHEL",
@@ -9398,7 +9398,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966617Z"
+      "last_updated": "2026-12-30T21:26:42.962160Z"
     },
     {
       "symbol": "SYPNL",
@@ -9419,7 +9419,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966657Z"
+      "last_updated": "2026-12-30T21:26:42.962201Z"
     },
     {
       "symbol": "USLB",
@@ -9440,7 +9440,7 @@
       "roe_score": 0,
       "pbv_score": 0,
       "momentum_score": 0,
-      "last_updated": "2026-12-29T18:05:37.966689Z"
+      "last_updated": "2026-12-30T21:26:42.962232Z"
     }
   ]
 }
